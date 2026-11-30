@@ -1,0 +1,48 @@
+{
+  "video_id": "4H3uTUMa8yU",
+  "title": "AI chạy cả đêm, sáng ra bạn vẫn phải giải thích lại",
+  "channel": "Thanh Trần - 5 Phút AI",
+  "channel_id": "UCTumIe5W_2OoKUEDAq3xsKQ",
+  "published": "2026-11-29T03:24:25+00:00",
+  "url": "https://www.youtube.com/watch?v=4H3uTUMa8yU",
+  "thumbnail": "https://i.ytimg.com/vi/4H3uTUMa8yU/mqdefault.jpg",
+  "core": "Muốn AI chạy dài mà không lệch hướng, hãy lưu dữ liệu và quyết định chốt vào một kho/file hướng dẫn chung thay vì nhắc lại prompt mỗi ngày.",
+  "sections": [
+    {
+      "heading": "Vấn đề khi giao việc dài cho AI",
+      "timestamp": "00:00",
+      "points": [
+        "AI tốn chi phí và thời gian dọn dẹp nếu thiếu các mốc chốt quyết định dọc đường.",
+        "Khảo sát ở doanh nghiệp 250 người: 78,6% dùng AI nhưng 73,6% tự làm theo cách riêng."
+      ]
+    },
+    {
+      "heading": "Chuẩn hóa cho cá nhân",
+      "timestamp": "04:05",
+      "points": [
+        "Tạo file ghi sẵn quy tắc đã chốt giúp giảm số lần sửa đáp án AI từ 3 xuống 1."
+      ]
+    },
+    {
+      "heading": "Quản lý AI theo đội nhóm",
+      "timestamp": "06:22",
+      "points": [
+        "Lưu dữ liệu vào thư mục chung để các AI khác nhau đều truy cập một nguồn chuẩn.",
+        "Lưu mỗi bản một file riêng, giúp giữ lịch sử chỉnh sửa và hỗ trợ AI tự gửi thông báo duyệt."
+      ]
+    },
+    {
+      "heading": "Đo lường hiệu quả",
+      "timestamp": "12:24",
+      "points": [
+        "Hiệu quả thể hiện qua việc giảm tần suất giải thích lại và AI chủ động đặt câu hỏi đáng giá."
+      ]
+    }
+  ],
+  "topics": [
+    "Ứng dụng AI",
+    "Quản lý công việc",
+    "Workflow AI"
+  ],
+  "summarized_at": "2026-11-30T03:37:21.682071+00:00"
+}

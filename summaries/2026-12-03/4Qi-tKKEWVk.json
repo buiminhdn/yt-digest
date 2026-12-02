@@ -1,0 +1,50 @@
+{
+  "video_id": "4Qi-tKKEWVk",
+  "title": "Vibe Coding Với Claude Cho Người Mới Bắt Đầu",
+  "channel": "Nhật Anh AI",
+  "channel_id": "UCA_COBb6hjOWBYGRUBHwy6g",
+  "published": "2026-12-02T13:07:48+00:00",
+  "url": "https://www.youtube.com/watch?v=4Qi-tKKEWVk",
+  "thumbnail": "https://i.ytimg.com/vi/4Qi-tKKEWVk/mqdefault.jpg",
+  "core": "Khóa học vibe coding hướng dẫn người non-tech xây dựng ứng dụng SaaS thực tế bằng AI (Claude Code, Supabase, Vercel) chỉ bằng ngôn ngữ tự nhiên từ A đến Z.",
+  "sections": [
+    {
+      "heading": "Vibe coding là gì",
+      "timestamp": "04:55",
+      "points": [
+        "Vibe coding là xây dựng phần mềm bằng cách nói chuyện với AI bằng ngôn ngữ tự nhiên.",
+        "Claude Code (Anthropic) cho phép AI tự động đọc thư mục, sửa nhiều file và dựng app hoàn chỉnh từ A đến Z."
+      ]
+    },
+    {
+      "heading": "Lên plan và thiết kế UI/UX",
+      "timestamp": "16:00",
+      "points": [
+        "Xác định rõ vấn đề (ai gặp, khi nào, mất gì) trước khi cho AI viết code.",
+        "Dùng chế độ plan và lệnh /design trong Claude Code để tạo bản vẽ UI/UX trước khi code."
+      ]
+    },
+    {
+      "heading": "Xây dựng frontend và database",
+      "timestamp": "30:10",
+      "points": [
+        "Xây dựng frontend với dữ liệu mẫu (dummy data) bằng Claude Code để duyệt giao diện nhanh chóng.",
+        "Dùng Supabase làm database trên mây, kết nối bảo mật qua .env.local và để Claude tự động tạo bảng bằng SQL."
+      ]
+    },
+    {
+      "heading": "AI Agent và triển khai",
+      "timestamp": "55:05",
+      "points": [
+        "Tích hợp Claude API (model Sonnet 3.5) để làm AI agent tự động xử lý thông tin chat thành dữ liệu CRM.",
+        "Triển khai ứng dụng lên internet qua Vercel, kết nối GitHub để quản lý phiên bản code tự động."
+      ]
+    }
+  ],
+  "topics": [
+    "vibe coding",
+    "claude code",
+    "ai app development"
+  ],
+  "summarized_at": "2026-12-02T17:41:17.200212+00:00"
+}

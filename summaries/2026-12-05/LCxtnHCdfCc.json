@@ -1,0 +1,58 @@
+{
+  "video_id": "LCxtnHCdfCc",
+  "title": "Claude code + Blender có phải hướng xây kênh youtube an toàn năm 2027?",
+  "channel": "Nông Dân Học AI",
+  "channel_id": "UC7Oah4sE4VJ5oe1guO_KXfw",
+  "published": "2026-12-05T02:29:53+00:00",
+  "url": "https://www.youtube.com/watch?v=LCxtnHCdfCc",
+  "thumbnail": "https://i.ytimg.com/vi/LCxtnHCdfCc/mqdefault.jpg",
+  "core": "Kết hợp AI (Gemini, Claude) điều khiển Blender làm video 3D là hướng đi giảm cạnh tranh và hạn chế bị quét nội dung trùng lặp. Cần thuê cloud GPU để tối ưu chi phí, quản lý chặt bản quyền thư viện và phân bổ lịch đăng giãn cách.",
+  "sections": [
+    {
+      "heading": "Quy trình sản xuất video 3D bằng AI",
+      "timestamp": "01:20",
+      "points": [
+        "Sử dụng Gemini 4 hoặc Claude qua Antigravity để điều khiển Blender thực hiện dựng hình và hậu kỳ.",
+        "Thiết lập quy trình QC tự động bằng AI duyệt phân cảnh trước khi biên tập viên phê duyệt thủ công."
+      ]
+    },
+    {
+      "heading": "Giải pháp phần cứng và chi phí",
+      "timestamp": "08:21",
+      "points": [
+        "Thuê GPU linh hoạt qua RunPod thay vì đầu tư dàn máy chuyên dụng tốn hơn 300 triệu đồng.",
+        "Chi phí thuê render mỗi tập phim Blender dao động khoảng vài trăm nghìn đồng."
+      ]
+    },
+    {
+      "heading": "Bản quyền và an toàn tài nguyên",
+      "timestamp": "07:13",
+      "points": [
+        "Quét mã độc cẩn thận khi tải repository và add-on Blender từ GitHub.",
+        "Kiểm tra nghiêm ngặt giấy phép thương mại (commercial license) của thư viện 3D trước khi dùng cho video bật kiếm tiền."
+      ]
+    },
+    {
+      "heading": "Bảo mật tài khoản và hệ thống API",
+      "timestamp": "19:42",
+      "points": [
+        "Dùng proxy US, trình duyệt có vân tay số riêng biệt để hạn chế chết tài khoản AI và công cụ tạo video.",
+        "Sử dụng công cụ Key Vault quản lý tập trung và khóa cứng YubiKey bảo mật lớp truy cập API."
+      ]
+    },
+    {
+      "heading": "Chiến lược vận hành kênh tránh quét",
+      "timestamp": "15:02",
+      "points": [
+        "Đăng giãn cách 3-5 ngày/video, thay đổi đa dạng thumbnail và thời lượng, không dùng một format cố định.",
+        "Ẩn hoặc tắt kiếm tiền các video cũ đã hết lượt xem để giảm nguy cơ thuật toán YouTube quét hàng loạt."
+      ]
+    }
+  ],
+  "topics": [
+    "YouTube Automation",
+    "Blender 3D",
+    "AI Video Workflow"
+  ],
+  "summarized_at": "2026-12-05T03:43:54.070275+00:00"
+}

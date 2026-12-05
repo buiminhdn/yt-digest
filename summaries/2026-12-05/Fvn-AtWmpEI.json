@@ -1,0 +1,35 @@
+{
+  "video_id": "Fvn-AtWmpEI",
+  "title": "Sự thật đằng sau những VẬN XUI \"Từ Trên Trời Rơi Xuống\" | Beyond Limits",
+  "channel": "Beyond Limits",
+  "channel_id": "UChF0WITkBGqZ6VqETSPivww",
+  "published": "2026-12-04T11:30:21+00:00",
+  "url": "https://www.youtube.com/watch?v=Fvn-AtWmpEI",
+  "thumbnail": "https://i.ytimg.com/vi/Fvn-AtWmpEI/mqdefault.jpg",
+  "core": "Phần lớn vận xui (Zemblanity) bắt nguồn từ các sai sót nhỏ tích lũy và cảnh báo bị bỏ qua thay vì sự ngẫu nhiên. Kiểm soát các điều kiện nền tảng trước khi biến cố xảy ra giúp ngăn chặn rủi ro thành thảm họa.",
+  "sections": [
+    {
+      "heading": "Bản chất của Zemblanity",
+      "timestamp": "00:51",
+      "points": [
+        "Zemblanity chỉ những rủi ro lẽ ra phòng tránh được, hình thành qua 3 cấp độ: cá nhân, tổ chức và hệ thống xã hội.",
+        "Mô hình các lớp phòng vệ của James Reason chỉ ra thảm họa xảy ra khi nhiều lớp bảo vệ cùng thủng lỗ."
+      ]
+    },
+    {
+      "heading": "Hệ thống kiểm soát rủi ro",
+      "timestamp": "06:05",
+      "points": [
+        "Áp dụng kỹ thuật tiền nghiệm thất bại (Premortem) của Gary Klein để liệt kê nguyên nhân dự án đổ bể trước 1 tháng.",
+        "Cộng thêm 30 phút dự phòng hoặc tính thời gian di chuyển gấp 1,5 lần; đặt hạn chót sớm hơn 1-2 ngày.",
+        "Kiểm toán 4 lĩnh vực mỗi tháng (sức khỏe, tài chính, phương tiện, công việc) và xử lý cảnh báo trước lần thứ 3."
+      ]
+    }
+  ],
+  "topics": [
+    "Quản trị rủi ro",
+    "Phát triển bản thân",
+    "Tâm lý học hành vi"
+  ],
+  "summarized_at": "2026-12-05T03:43:54.070275+00:00"
+}

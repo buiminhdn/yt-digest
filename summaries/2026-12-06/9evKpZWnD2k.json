@@ -1,0 +1,42 @@
+{
+  "video_id": "9evKpZWnD2k",
+  "title": "AI đắt chưa chắc làm việc của bạn tốt hơn? Mình chấm 4 bậc giá Claude bằng 10 việc thật",
+  "channel": "Thanh Trần - 5 Phút AI",
+  "channel_id": "UCTumIe5W_2OoKUEDAq3xsKQ",
+  "published": "2026-12-05T05:43:30+00:00",
+  "url": "https://www.youtube.com/watch?v=9evKpZWnD2k",
+  "thumbnail": "https://i.ytimg.com/vi/9evKpZWnD2k/mqdefault.jpg",
+  "core": "Model rẻ nhất (Haiku) đạt 7,5/10 điểm trong khi bậc đắt gấp 76 lần (Fable) chỉ đạt 8,5 điểm. Doanh nghiệp nên thử hạ một bậc model để cắt giảm chi phí mà vẫn giữ hiệu quả.",
+  "sections": [
+    {
+      "heading": "Thử nghiệm 4 bậc Claude",
+      "timestamp": "03:51",
+      "points": [
+        "Haiku giá 0,10 USD/triệu token tốn 0,037 USD đạt 7,5 điểm; Fable giá 8 USD tốn 2,85 USD đạt 8,5 điểm.",
+        "Ở 2 tác vụ khó nhất, model đắt gấp 76 lần tiền vẫn không ghi thêm được điểm nào."
+      ]
+    },
+    {
+      "heading": "Chi phí thực khi dùng AI",
+      "timestamp": "06:35",
+      "points": [
+        "Hoá đơn thực gồm 4 dòng: tiền model, công đọc lại, công sửa tay và công đổi câu lệnh.",
+        "Cho model rẻ chạy thử 2-3 lần vẫn tốn ít tiền hơn chạy một lần ở model đắt nhất."
+      ]
+    },
+    {
+      "heading": "Cách tối ưu triển khai",
+      "timestamp": "12:32",
+      "points": [
+        "Dùng bộ đề công việc thực tế để kiểm tra trước khi phê duyệt chi phí model cao cấp.",
+        "Phân tầng tác vụ: giao việc thường ngày cho model rẻ, chỉ chuyển ca khó lên model đắt."
+      ]
+    }
+  ],
+  "topics": [
+    "Tối ưu chi phí AI",
+    "Claude Anthropic",
+    "Ứng dụng AI doanh nghiệp"
+  ],
+  "summarized_at": "2026-12-06T03:22:35.247839+00:00"
+}

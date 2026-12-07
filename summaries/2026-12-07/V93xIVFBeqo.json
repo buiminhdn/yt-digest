@@ -1,0 +1,59 @@
+{
+  "video_id": "V93xIVFBeqo",
+  "title": "Vì Sao AI Vẫn Chưa Chạm Trần?",
+  "channel": "Nhật Anh AI",
+  "channel_id": "UCA_COBb6hjOWBYGRUBHwy6g",
+  "published": "2026-12-06T13:10:09+00:00",
+  "url": "https://www.youtube.com/watch?v=V93xIVFBeqo",
+  "thumbnail": "https://i.ytimg.com/vi/V93xIVFBeqo/mqdefault.jpg",
+  "core": "AI không chạm trần nhờ kết hợp 4 động lực mới vượt qua giới hạn pre-training: suy luận (reasoning), đa tác tử (multi-agent), chuỗi việc dài hạn (long horizon) và tự cải thiện đệ quy hướng tới siêu trí tuệ.",
+  "sections": [
+    {
+      "heading": "Giới hạn của Pre-training",
+      "timestamp": "01:49",
+      "points": [
+        "Scaling law tăng kích thước mô hình nghìn lần từ GPT-1 (117 triệu tham số) lên GPT-3 (175 tỷ tham số).",
+        "Khoảng 300.000 tỷ token dữ liệu công khai của con người dự kiến sẽ cạn kiệt trong giai đoạn 2026–2032.",
+        "Chi phí compute tăng gấp 100 lần (GPT-4 tốn hơn 100 triệu USD) nhưng mang lại hiệu suất suy giảm dần."
+      ]
+    },
+    {
+      "heading": "Đột phá Reasoning",
+      "timestamp": "06:54",
+      "points": [
+        "Cho AI thêm 20 giây suy nghĩ từng bước đem lại hiệu quả tương đương phóng to mô hình hơn 100.000 lần.",
+        "Mô hình reasoning (như OpenAI o1) giúp giải quyết bài toán phức tạp mà không cần tốn hàng tỷ USD huấn luyện lại."
+      ]
+    },
+    {
+      "heading": "Phối hợp Multi-agent",
+      "timestamp": "10:39",
+      "points": [
+        "Hệ thống đa tác tử (1 lead agent chia việc cho nhiều sub-agent song song) tăng hiệu suất tới 90,2% so với agent đơn lẻ.",
+        "Bị giới hạn bởi lượng token tiêu tốn lớn và chỉ tối ưu với các tác vụ có tính độc lập cao."
+      ]
+    },
+    {
+      "heading": "Năng lực Long horizon",
+      "timestamp": "14:29",
+      "points": [
+        "Cải thiện độ chính xác từ 99% lên 99,9% mỗi bước giúp AI duy trì chuỗi tác vụ dài gấp 10 lần (từ 69 lên 700 bước).",
+        "Theo METR, độ dài tác vụ AI giải quyết được tăng gấp đôi mỗi 4 tháng, từ vài giây (2019) lên hơn 16 giờ (2026)."
+      ]
+    },
+    {
+      "heading": "Tự cải thiện đệ quy",
+      "timestamp": "18:07",
+      "points": [
+        "AI bắt đầu tự tham gia nghiên cứu AI: Claude dẫn dắt 26% công việc R&D tại Anthropic vào tháng 8/2026 (so với dưới 1% hồi tháng 2/2026).",
+        "Vòng lặp AI tạo ra phiên bản AI thông minh hơn là con đường trực tiếp dẫn tới Superintelligence."
+      ]
+    }
+  ],
+  "topics": [
+    "Trí tuệ nhân tạo",
+    "Reasoning Model",
+    "Superintelligence"
+  ],
+  "summarized_at": "2026-12-07T03:41:43.243174+00:00"
+}

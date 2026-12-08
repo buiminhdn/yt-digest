@@ -1,8 +1,4 @@
 {
-  "ObhrJogXI7w": {
-    "status": "done",
-    "date": "2026-11-05"
-  },
   "NOe2FmTkd6c": {
     "status": "done",
     "date": "2026-11-06"
@@ -378,5 +374,23 @@
   "jQT3GIID2Mw": {
     "status": "done",
     "date": "2026-12-07"
+  },
+  "I_A4-LsIOcY": {
+    "status": "done",
+    "date": "2026-12-08"
+  },
+  "fCvytoCMU4g": {
+    "status": "done",
+    "date": "2026-12-08"
+  },
+  "q0aszWBtkyo": {
+    "status": "skipped",
+    "reason": "short",
+    "date": "2026-12-08"
+  },
+  "aS0K4FGEC_M": {
+    "status": "skipped",
+    "reason": "short",
+    "date": "2026-12-08"
   }
 }

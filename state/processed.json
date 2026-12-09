@@ -1,12 +1,4 @@
 {
-  "NOe2FmTkd6c": {
-    "status": "done",
-    "date": "2026-11-06"
-  },
-  "-s5SUmP5MGo": {
-    "status": "done",
-    "date": "2026-11-06"
-  },
   "hbmxNRetchU": {
     "status": "done",
     "date": "2026-11-07"
@@ -392,5 +384,9 @@
     "status": "skipped",
     "reason": "short",
     "date": "2026-12-08"
+  },
+  "KMxfZyifxLY": {
+    "status": "done",
+    "date": "2026-12-09"
   }
 }

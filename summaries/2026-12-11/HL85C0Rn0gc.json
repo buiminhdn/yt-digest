@@ -1,0 +1,53 @@
+{
+  "video_id": "HL85C0Rn0gc",
+  "title": "Cách Dùng Claude Tiết Kiệm - Không Lo Hết Usage",
+  "channel": "Nhật Anh AI",
+  "channel_id": "UCA_COBb6hjOWBYGRUBHwy6g",
+  "published": "2026-12-10T12:58:29+00:00",
+  "url": "https://www.youtube.com/watch?v=HL85C0Rn0gc",
+  "thumbnail": "https://i.ytimg.com/vi/HL85C0Rn0gc/mqdefault.jpg",
+  "core": "Tiết kiệm hơn 60% usage trên Claude bằng cách kết hợp 3 mod tự động (Read Router, Sub-agent Router, Effort Optimizer) và thay đổi thói quen quản lý bối cảnh hội thoại.",
+  "sections": [
+    {
+      "heading": "Cơ chế tính Usage và Token",
+      "timestamp": "01:00",
+      "points": [
+        "Usage được tính bằng Token (đầu vào và đầu ra), giới hạn theo khung 5 giờ và theo tuần.",
+        "Mỗi tin nhắn mới đòi hỏi Claude đọc lại toàn bộ bối cảnh hội thoại trước đó, dẫn đến tốn token lũy tiến."
+      ]
+    },
+    {
+      "heading": "3 Mod tự động tối ưu Usage",
+      "timestamp": "05:01",
+      "points": [
+        "Mod Read Router dùng model Haiku tóm tắt file dài trước, giúp tiết kiệm 39% token.",
+        "Mod Sub-agent Router phân công tác vụ nhỏ cho model rẻ hơn (Haiku/Sonnet), giảm 66% token so với mặc định dùng Opus.",
+        "Mod Effort Optimizer tự đề xuất mức độ suy nghĩ phù hợp cho từng prompt, tránh suy nghĩ quá tải làm tốn chi phí."
+      ]
+    },
+    {
+      "heading": "Thói quen giao việc và chọn Model",
+      "timestamp": "13:15",
+      "points": [
+        "Dùng Sonnet cho công việc hàng ngày thay vì Opus giúp giảm 50% chi phí token.",
+        "Mỗi công việc nên mở một phiên làm việc riêng để tận dụng Prompt Caching (chỉ tốn 1/20 chi phí đọc lại bối cảnh).",
+        "Sử dụng skill /grill-me để Claude phỏng vấn chi tiết yêu cầu trước khi thực hiện dự án lớn, tránh làm sai gây tốn usage."
+      ]
+    },
+    {
+      "heading": "Quản lý file bối cảnh và câu hỏi phụ",
+      "timestamp": "17:48",
+      "points": [
+        "Giữ file CLAUDE.md ngắn gọn dưới 200 dòng, chuyển hướng dẫn chi tiết vào các file skill hoặc project.",
+        "Dùng lệnh /btw (by the way) cho các câu hỏi lặt vặt để không đưa nội dung phụ vào bối cảnh cuộc hội thoại.",
+        "Gõ lệnh /usage để kiểm tra chi tiết công cụ hoặc sub-agent nào đang tiêu tốn nhiều token nhất."
+      ]
+    }
+  ],
+  "topics": [
+    "Claude AI",
+    "Tối ưu Usage",
+    "Claude Code Mods"
+  ],
+  "summarized_at": "2026-12-11T11:40:04.998926+00:00"
+}

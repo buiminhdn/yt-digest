@@ -1,12 +1,4 @@
 {
-  "bx_4PigZJhw": {
-    "status": "done",
-    "date": "2026-11-08"
-  },
-  "CI9lUqleyQs": {
-    "status": "done",
-    "date": "2026-11-08"
-  },
   "I1fEgtllIEc": {
     "status": "done",
     "date": "2026-11-09"
@@ -400,5 +392,23 @@
   "VMyPij2gAdY": {
     "status": "done",
     "date": "2026-12-10"
+  },
+  "AV-aPkZb-ko": {
+    "attempts": 1,
+    "status": "failed",
+    "error": "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}",
+    "date": "2026-12-11"
+  },
+  "JhqfVKtmst4": {
+    "status": "done",
+    "date": "2026-12-11"
+  },
+  "HL85C0Rn0gc": {
+    "status": "done",
+    "date": "2026-12-11"
+  },
+  "jtPnXA0O8Og": {
+    "status": "done",
+    "date": "2026-12-11"
   }
 }

@@ -1,0 +1,42 @@
+{
+  "video_id": "E2nT-LfSuvg",
+  "title": "Claude Explore: Thư Viện Apps Và Artifacts Miễn Phí",
+  "channel": "Nhật Anh AI",
+  "channel_id": "UCA_COBb6hjOWBYGRUBHwy6g",
+  "published": "2026-12-13T13:30:30+00:00",
+  "url": "https://www.youtube.com/watch?v=E2nT-LfSuvg",
+  "thumbnail": "https://i.ytimg.com/vi/E2nT-LfSuvg/mqdefault.jpg",
+  "core": "Claude Explore là thư viện Artifacts cho phép sao chép nhanh mọi ứng dụng cộng đồng bằng tính năng Make it your own để tiếp tục tùy biến. Người dùng có thể lập trình thêm tính năng qua prompt chat Claude, hiện tính năng tạo profile chia sẻ ứng dụng yêu cầu gói Ultra 200 USD.",
+  "sections": [
+    {
+      "heading": "Thư viện Explore và tính năng clone",
+      "timestamp": "00:00",
+      "points": [
+        "Explore là kho lưu trữ ứng dụng, dashboard và game tạo hoàn toàn từ Claude Artifacts.",
+        "Nút Make it your own nhân bản mã nguồn artifact của người khác về tài khoản cá nhân trong vài giây."
+      ]
+    },
+    {
+      "heading": "Điều kiện tạo Profile chia sẻ",
+      "timestamp": "05:40",
+      "points": [
+        "Muốn xuất bản artifact lên kho Explore công khai cần thiết lập Public Profile.",
+        "Anthropic hiện chỉ cấp quyền tạo profile cho tài khoản gói Ultra 200 USD, chưa hỗ trợ gói Pro và Max."
+      ]
+    },
+    {
+      "heading": "Tùy biến và mở rộng Artifact",
+      "timestamp": "07:35",
+      "points": [
+        "Dùng prompt trong khung chat Claude để chỉnh sửa trực tiếp mã nguồn của artifact đã clone.",
+        "Có thể tích hợp API bên ngoài như Fal AI và GPT Image 2 để bổ sung tính năng sửa ảnh bằng AI."
+      ]
+    }
+  ],
+  "topics": [
+    "Claude AI",
+    "Claude Artifacts",
+    "Claude Explore"
+  ],
+  "summarized_at": "2026-12-14T10:05:46.724117+00:00"
+}

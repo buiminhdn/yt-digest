@@ -1,0 +1,42 @@
+{
+  "video_id": "PQ9iqAWa9ic",
+  "title": "3 thói quen làm Claude hết hạn mức sớm",
+  "channel": "Thanh Trần - 5 Phút AI",
+  "channel_id": "UCTumIe5W_2OoKUEDAq3xsKQ",
+  "published": "2026-12-17T00:56:38+00:00",
+  "url": "https://www.youtube.com/watch?v=PQ9iqAWa9ic",
+  "thumbnail": "https://i.ytimg.com/vi/PQ9iqAWa9ic/mqdefault.jpg",
+  "core": "Hạn mức Claude hao hụt chủ yếu do mô hình phải đọc lại ngữ cảnh cũ; duy trì bộ nhớ đệm (cache) và cắt giảm dữ liệu nạp lại là chìa khóa tiết kiệm.",
+  "sections": [
+    {
+      "heading": "Cơ chế đọc lại và cache",
+      "timestamp": "00:51",
+      "points": [
+        "Mỗi lần gửi tin Claude đọc lại toàn bộ lịch sử, chi phí đọc qua cache rẻ hơn từ 1/10 trở xuống.",
+        "Bộ nhớ đệm sẽ mất hiệu lực nếu đổi mô hình, chèn nội dung vào giữa hoặc ngừng chat quá 1 tiếng."
+      ]
+    },
+    {
+      "heading": "Mỗi việc một phiên chat",
+      "timestamp": "02:09",
+      "points": [
+        "Phiên chat dồn cả ngày tốn token gấp đôi; nên dùng lệnh /clear hoặc mở phiên mới khi đổi việc.",
+        "Nếu việc dang dở, yêu cầu Claude viết bản bàn giao tóm tắt 1 trang để dán sang phiên mới."
+      ]
+    },
+    {
+      "heading": "Cố định model và tinh giản luật",
+      "timestamp": "04:18",
+      "points": [
+        "Không đổi model giữa phiên làm mất cache; việc nhỏ nên giao cho tác nhân con (sub-agent) xử lý riêng.",
+        "Giữ file hướng dẫn dưới 200 dòng, chuyển quy trình dài vào skill và dùng lệnh /doctor để lọc bớt luật thừa."
+      ]
+    }
+  ],
+  "topics": [
+    "Claude AI",
+    "Claude Code",
+    "Tối ưu token"
+  ],
+  "summarized_at": "2026-12-17T02:39:15.522516+00:00"
+}

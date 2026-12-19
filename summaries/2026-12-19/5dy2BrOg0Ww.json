@@ -1,0 +1,47 @@
+{
+  "video_id": "5dy2BrOg0Ww",
+  "title": "App AI làm xong rồi, nhân viên dùng kiểu gì? Mình thử kiểm tra với 3 câu hỏi khó",
+  "channel": "Thanh Trần - 5 Phút AI",
+  "channel_id": "UCTumIe5W_2OoKUEDAq3xsKQ",
+  "published": "2026-12-18T13:00:35+00:00",
+  "url": "https://www.youtube.com/watch?v=5dy2BrOg0Ww",
+  "thumbnail": "https://i.ytimg.com/vi/5dy2BrOg0Ww/mqdefault.jpg",
+  "core": "Để app do AI tạo dùng được thực tế, nên xây dựng dạng module trên nền tảng quản trị có sẵn thay vì làm mới từ đầu nhằm tận dụng dữ liệu thật, phân quyền và app di động.",
+  "sections": [
+    {
+      "heading": "3 điểm nghẽn của app do AI tạo",
+      "timestamp": "00:00",
+      "points": [
+        "Hầu hết app do AI tự code từ đầu đều vướng 3 lỗi: kho dữ liệu trống, thiếu phân quyền và khó dùng trên điện thoại."
+      ]
+    },
+    {
+      "heading": "Chuẩn bị Claude Code và Cogover",
+      "timestamp": "03:16",
+      "points": [
+        "Cài bộ 27 kỹ năng của Cogover vào Claude Code và lưu API key qua biến môi trường của máy tính."
+      ]
+    },
+    {
+      "heading": "AI viết và tự kiểm thử module",
+      "timestamp": "04:49",
+      "points": [
+        "Claude Code tự động rà soát bảo mật, sửa lỗi hiển thị di động và vượt qua 49 bài test trong 38 phút."
+      ]
+    },
+    {
+      "heading": "Kiểm tra thực tế khi vận hành",
+      "timestamp": "08:33",
+      "points": [
+        "Module cập nhật số liệu ngay khi có đơn hàng mới mà không cần nhập lại hay xuất file Excel.",
+        "Tự động khóa quyền xem dữ liệu giữa các chi nhánh và tích hợp thẳng vào app điện thoại sẵn có."
+      ]
+    }
+  ],
+  "topics": [
+    "Claude Code",
+    "Cogover",
+    "Phát triển ứng dụng AI"
+  ],
+  "summarized_at": "2026-12-19T01:28:49.472780+00:00"
+}

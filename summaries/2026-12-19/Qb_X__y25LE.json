@@ -1,0 +1,61 @@
+{
+  "video_id": "Qb_X__y25LE",
+  "title": "Tất Cả Những Gì Bạn Cần Biết Về Claude Duet",
+  "channel": "Nhật Anh AI",
+  "channel_id": "UCA_COBb6hjOWBYGRUBHwy6g",
+  "published": "2026-12-18T04:00:16+00:00",
+  "url": "https://www.youtube.com/watch?v=Qb_X__y25LE",
+  "thumbnail": "https://i.ytimg.com/vi/Qb_X__y25LE/mqdefault.jpg",
+  "core": "Claude Duet là trợ lý AI luôn chạy 24/7 trên cloud Anthropic, tự động nhắc việc, thực thi quy trình và điều phối giao việc cho Claude Code mà không cần prompt liên tục.",
+  "sections": [
+    {
+      "heading": "Bản chất và cơ chế hoạt động",
+      "timestamp": "00:40",
+      "points": [
+        "Hoạt động 24/7 độc lập trên máy chủ Anthropic, tiếp tục xử lý công việc ngay cả khi người dùng tắt máy.",
+        "Đóng vai trò điều phối tổng thể, dùng chung bộ nhớ, project và kỹ năng với Claude Chat lẫn Claude Code.",
+        "Tự phân loại công việc thành hai nhóm: việc tự giải quyết hoặc việc cần người dùng cấp quyền xác nhận."
+      ]
+    },
+    {
+      "heading": "Cài đặt và giao diện sử dụng",
+      "timestamp": "04:56",
+      "points": [
+        "Yêu cầu gói thuê bao trả phí (Pro, Max, Ultra, Team) và chạy trên ứng dụng độc lập cho điện thoại/máy tính.",
+        "Giao diện chia 4 khu vực chính: khung chat Everything, Channels theo dự án, danh mục Tasks và kho Make.",
+        "Tự động kết nối dữ liệu từ các connector như Gmail, Google Calendar và công cụ ghi âm họp Plaud."
+      ]
+    },
+    {
+      "heading": "Tác vụ tự động hóa và lịch trình",
+      "timestamp": "11:30",
+      "points": [
+        "Tự học văn phong từ 53 email mẫu để thay người dùng soạn thảo và duyệt bình luận tự động trên YouTube.",
+        "Thiết lập lịch chạy định kỳ (Scheduled tasks) để gửi bản tin Morning brief và chuẩn bị tài liệu trước họp.",
+        "Chủ động gửi thông báo ngẫu hứng khi phát hiện thay đổi lịch trình hoặc công việc sắp đến hạn."
+      ]
+    },
+    {
+      "heading": "Phối hợp với Claude Code",
+      "timestamp": "26:58",
+      "points": [
+        "Duet hoạt động trên cloud nhận việc qua điện thoại, sau đó giao tác vụ nặng cần can thiệp file cho Claude Code trên máy tính.",
+        "Tự động xử lý tình huống phát sinh như chuyển video 4K sang bản preview 1080p khi file vượt ngưỡng 12 MB."
+      ]
+    },
+    {
+      "heading": "Chi phí và quản lý usage",
+      "timestamp": "30:00",
+      "points": [
+        "Anthropic cấp 500 USD credit khuyến mãi mỗi tuần để dùng thử Duet đến hết ngày 08/01.",
+        "Mặc định chạy mô hình Opus nên ngốn rất nhiều usage, chỉ phù hợp duy trì với gói Max/Ultra từ 100 USD/tháng."
+      ]
+    }
+  ],
+  "topics": [
+    "Claude Duet",
+    "AI Agent",
+    "Anthropic"
+  ],
+  "summarized_at": "2026-12-19T01:28:49.472780+00:00"
+}

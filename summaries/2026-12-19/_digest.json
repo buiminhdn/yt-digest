@@ -1,0 +1,21 @@
+{
+  "highlights": [
+    "Xây dựng app AI dạng module trên nền tảng có sẵn giúp giải quyết triệt để lỗi thiếu phân quyền và dữ liệu trống.",
+    "Claude Code có thể tự động kiểm tra bảo mật, sửa giao diện di động và vượt qua 49 bài test trong 38 phút.",
+    "Claude Duet vận hành độc lập 24/7 trên đám mây để tự động hóa quy trình và chia sẻ bộ nhớ với Claude Code.",
+    "Claude Duet mặc định dùng Opus gây tốn usage, phù hợp duy trì trên các gói dịch vụ từ 100 USD mỗi tháng."
+  ],
+  "themes": [
+    {
+      "title": "Ứng dụng và phối hợp với Claude Code",
+      "points": [
+        "Claude Code có thể tích hợp 27 kỹ năng Cogover để thiết lập phân quyền chi nhánh và đồng bộ dữ liệu thời gian thực.",
+        "Claude Duet nhận chỉ thị trên đám mây qua điện thoại rồi phân bổ tác vụ chỉnh sửa file cho Claude Code trên máy tính."
+      ],
+      "video_ids": [
+        "5dy2BrOg0Ww",
+        "Qb_X__y25LE"
+      ]
+    }
+  ]
+}

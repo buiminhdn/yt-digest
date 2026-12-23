@@ -1,0 +1,44 @@
+{
+  "video_id": "ilVX1IbR5TI",
+  "title": "Plaud Note Pro: Trợ Lý AI Thay Mình Ghi Chép Mọi Thứ",
+  "channel": "Nhật Anh AI",
+  "channel_id": "UCA_COBb6hjOWBYGRUBHwy6g",
+  "published": "2026-12-22T12:55:14+00:00",
+  "url": "https://www.youtube.com/watch?v=ilVX1IbR5TI",
+  "thumbnail": "https://i.ytimg.com/vi/ilVX1IbR5TI/mqdefault.jpg",
+  "core": "Plaud Note Pro (6.8 triệu đồng) là thiết bị ghi âm AI mỏng như thẻ tín dụng, tự động tóm tắt cuộc họp online và offline chính xác bằng tiếng Việt, tích hợp hoàn hảo với Claude qua MCP.",
+  "sections": [
+    {
+      "heading": "Tổng quan thiết bị",
+      "timestamp": "04:18",
+      "points": [
+        "Kích thước dày 2.99 mm, nặng 30 g, tích hợp nam châm MagSafe gắn sau điện thoại.",
+        "Dung lượng pin 50 giờ, sạc 1 lần dùng cả tháng với 300 phút miễn phí mỗi tháng (gói Pro 1.200 phút khoảng 200k/tháng, Unlimited khoảng 500k/tháng).",
+        "Đạt 4 chuẩn bảo mật quốc tế: SOC 2 Type II, HIPAA, GDPR, EN 18031."
+      ]
+    },
+    {
+      "heading": "Tính năng và trải nghiệm",
+      "timestamp": "04:49",
+      "points": [
+        "Ghi âm kép (cuộc gọi và họp trực tiếp) với micro khử tiếng ồn trong bán kính 5 mét.",
+        "Tốc độ chuyển đổi âm thanh sang văn bản cực nhanh (dưới 1 phút cho cuộc họp 27 phút qua Wi-Fi).",
+        "AI tự động phân tách người nói, sửa lỗi chính tả từ tiếng Anh lẫn tiếng Việt, phân loại theo chủ đề và trích xuất Action Items."
+      ]
+    },
+    {
+      "heading": "Tích hợp AI Assistant",
+      "timestamp": "11:06",
+      "points": [
+        "Kết nối với Claude qua MCP (Model Context Protocol) để tự động đọc toàn bộ biên bản cuộc họp và tạo email follow-up.",
+        "Tính năng Ask Plaud cho phép hỏi đáp trực tiếp và trích dẫn chính xác thời điểm trong file ghi âm."
+      ]
+    }
+  ],
+  "topics": [
+    "Plaud Note Pro",
+    "Trợ lý AI",
+    "Quản lý công việc"
+  ],
+  "summarized_at": "2026-12-23T03:10:43.571120+00:00"
+}

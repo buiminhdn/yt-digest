@@ -1,0 +1,57 @@
+{
+  "video_id": "T4nzF5x5Yqk",
+  "title": "Dựng AI agent đầu tiên cho chính bạn bằng Claude Code trong 21 phút (không cần viết code)",
+  "channel": "Thanh Trần - 5 Phút AI",
+  "channel_id": "UCTumIe5W_2OoKUEDAq3xsKQ",
+  "published": "2026-12-21T15:28:20+00:00",
+  "url": "https://www.youtube.com/watch?v=T4nzF5x5Yqk",
+  "thumbnail": "https://i.ytimg.com/vi/T4nzF5x5Yqk/mqdefault.jpg",
+  "core": "Dựng AI agent trên Claude Code không cần code bằng cách tạo thư mục nhập môn, thiết lập bộ luật, số tay hành động và lịch chạy tự động.",
+  "sections": [
+    {
+      "heading": "Khác biệt Chat và Agent",
+      "timestamp": "01:05",
+      "points": [
+        "Chat: người dùng hỏi, AI trả lời, người dùng tự quyết định mọi bước.",
+        "Agent: người dùng đưa mục tiêu, AI tự quyết định cách làm và kiểm tra kết quả."
+      ]
+    },
+    {
+      "heading": "5 yếu tố cấu thành Agent",
+      "timestamp": "01:29",
+      "points": [
+        "Agent cần bộ não (chọn model), hiểu biết về bạn, công việc, luật lệ và công cụ.",
+        "4 yếu tố sau lưu trong thư mục làm việc, viết bằng ngôn ngữ tự nhiên."
+      ]
+    },
+    {
+      "heading": "Thiết lập thư mục nhập môn",
+      "timestamp": "02:37",
+      "points": [
+        "Tạo thư mục trống chứa logo, bài fanpage mẫu, ảnh cá nhân và file CLAUDE.md hướng dẫn nhập môn."
+      ]
+    },
+    {
+      "heading": "Sổ tay và Sổ ghi chép",
+      "timestamp": "10:29",
+      "points": [
+        "Sổ tay (skill) gồm các bước làm việc và danh sách tự kiểm trước khi nộp.",
+        "Sổ ghi chép lưu lại những gì AI học được sau mỗi lần sửa để tránh lặp lại lỗi cũ."
+      ]
+    },
+    {
+      "heading": "Chạy tự động với Lịch",
+      "timestamp": "15:46",
+      "points": [
+        "Sử dụng tính năng scheduled task trên Claude Code để Agent tự chạy định kỳ mỗi tối.",
+        "Lịch chạy trên máy cần mở máy và giữ ứng dụng hoạt động."
+      ]
+    }
+  ],
+  "topics": [
+    "AI Agent",
+    "Claude Code",
+    "Automation"
+  ],
+  "summarized_at": "2026-12-23T03:10:43.571120+00:00"
+}

@@ -1,0 +1,41 @@
+{
+  "video_id": "eLWdZOVHK04",
+  "title": "Build an AI Customer Support Agent to Reply at 11 PM, No Coding Required (Hands-on with Odoo)",
+  "channel": "Thanh Trần - 5 Phút AI",
+  "channel_id": "UCTumIe5W_2OoKUEDAq3xsKQ",
+  "published": "2026-12-23T13:51:17.072442+00:00",
+  "url": "https://www.youtube.com/watch?v=eLWdZOVHK04",
+  "thumbnail": "https://i.ytimg.com/vi/eLWdZOVHK04/mqdefault.jpg",
+  "core": "Dùng Odoo dựng nhân viên AI chăm sóc khách hàng tự động lúc nửa đêm bằng cách kết hợp số tay kiến thức và tính năng chat trực tiếp.",
+  "sections": [
+    {
+      "heading": "Chuẩn bị sổ tay",
+      "timestamp": "03:00",
+      "points": [
+        "Viết FAQ nội thất với 5 mục thường gặp.",
+        "Dùng số liệu cụ thể thay vì từ chung chung."
+      ]
+    },
+    {
+      "heading": "Tạo nhân viên AI",
+      "timestamp": "04:00",
+      "points": [
+        "Cài ứng dụng AI trên nền tảng Odoo.",
+        "Thiết lập vai trò, chỉ trả lời dựa trên tài liệu."
+      ]
+    },
+    {
+      "heading": "Kết nối live chat",
+      "timestamp": "07:49",
+      "points": [
+        "Cài ứng dụng trò chuyện trực tiếp trên website.",
+        "Thiết lập quy tắc AI chỉ trả lời khi tổng đài bận."
+      ]
+    }
+  ],
+  "topics": [
+    "AI Customer Support",
+    "Odoo"
+  ],
+  "summarized_at": "2026-12-24T02:50:39.319524+00:00"
+}

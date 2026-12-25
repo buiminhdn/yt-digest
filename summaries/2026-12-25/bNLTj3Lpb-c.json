@@ -1,0 +1,50 @@
+{
+  "video_id": "bNLTj3Lpb-c",
+  "title": "Claude Opus 5.6: Anthropic Trở Lại Ngôi Đầu?",
+  "channel": "Nhật Anh AI",
+  "channel_id": "UCA_COBb6hjOWBYGRUBHwy6g",
+  "published": "2026-12-24T04:20:37+00:00",
+  "url": "https://www.youtube.com/watch?v=bNLTj3Lpb-c",
+  "thumbnail": "https://i.ytimg.com/vi/bNLTj3Lpb-c/mqdefault.jpg",
+  "core": "Claude Opus 5.6 đạt 65 điểm trí thông minh tổng quát, vượt trội về lập trình và suy luận trực quan, cho phép tạo game 3D, video animation và báo cáo dữ liệu phức tạp hoàn toàn bằng code.",
+  "sections": [
+    {
+      "heading": "Điểm số Benchmark vượt trội",
+      "timestamp": "00:00",
+      "points": [
+        "Opus 5.6 đạt 65 điểm trí thông minh tổng quát, vượt GPT-6.3 Astra (61 điểm) và Gemini 4 Neon (59 điểm).",
+        "Dẫn đầu ở khả năng lập trình agentic với 57,6% và suy luận trực quan BenchCAD đạt 91,4%."
+      ]
+    },
+    {
+      "heading": "Khả năng ứng dụng thực tế",
+      "timestamp": "03:00",
+      "points": [
+        "Tạo trọn vẹn game 3D HTML 60fps, phim motion graphics và báo cáo dữ liệu tương tác từ code.",
+        "Duy trì sự tập trung cho tác vụ phức tạp dài hạn, tự tạo sub-agent để kiểm thử và sửa lỗi độc lập."
+      ]
+    },
+    {
+      "heading": "Hạn chế cần lưu ý",
+      "timestamp": "22:36",
+      "points": [
+        "Lớp bảo vệ (guardrails) quá chặt khiến model tự chuyển về phiên bản cũ khi gặp chủ đề nhạy cảm.",
+        "Cách trình bày suy luận đôi khi quá phức tạp và dài dòng so với phiên bản Opus 5.5."
+      ]
+    },
+    {
+      "heading": "Mẹo viết prompt tối ưu",
+      "timestamp": "24:14",
+      "points": [
+        "Giao trọn gói bài toán lớn kèm tiêu chuẩn đánh giá thay vì chia nhỏ quy trình thành từng bước.",
+        "Cung cấp trực tiếp hình ảnh bản vẽ hay ảnh chụp màn hình và đặt giới hạn thời gian chạy (ví dụ 60 phút)."
+      ]
+    }
+  ],
+  "topics": [
+    "Claude Opus 5.6",
+    "Anthropic AI",
+    "Lập trình AI"
+  ],
+  "summarized_at": "2026-12-25T02:41:20.734282+00:00"
+}

@@ -1,0 +1,59 @@
+{
+  "video_id": "FME6d3u1N6k",
+  "title": "Để ChatGPT giới thiệu doanh nghiệp của bạn: làm từ A đến Z với Claude Code",
+  "channel": "Thanh Trần - 5 Phút AI",
+  "channel_id": "UCTumIe5W_2OoKUEDAq3xsKQ",
+  "published": "2026-12-25T14:33:56+00:00",
+  "url": "https://www.youtube.com/watch?v=FME6d3u1N6k",
+  "thumbnail": "https://i.ytimg.com/vi/FME6d3u1N6k/mqdefault.jpg",
+  "core": "AI gợi ý doanh nghiệp dựa trên dữ liệu từ Google Maps, website chính thức và báo chí; không có dịch vụ nào cam kết được lên đề xuất 100%. Doanh nghiệp cần chuẩn hóa hồ sơ Maps, viết trang dịch vụ kèm số liệu giá thật và khai báo website lên Bing.",
+  "sections": [
+    {
+      "heading": "Cơ chế AI đề xuất thương hiệu",
+      "timestamp": "00:56",
+      "points": [
+        "97% câu hỏi tìm nhà cung cấp có AI nêu đích danh doanh nghiệp, nhưng chỉ 37% tên trùng lại sau một ngày.",
+        "AI lấy dữ liệu từ Google Maps, website công ty và các bài tổng hợp của bên thứ ba để trả lời khách."
+      ]
+    },
+    {
+      "heading": "Chuẩn hóa hồ sơ Google Maps",
+      "timestamp": "11:14",
+      "points": [
+        "Cần bổ sung ảnh công trình thực tế, khoảng giá và thời gian thi công vào hồ sơ vì AI nhắc giá ở 22/36 lượt hỏi.",
+        "Không nhồi từ khóa vào tên doanh nghiệp và không tặng quà lấy đánh giá để tránh bị khóa hồ sơ."
+      ]
+    },
+    {
+      "heading": "Xây dựng website chuẩn AI đọc",
+      "timestamp": "14:38",
+      "points": [
+        "Tạo trang riêng cho từng dịch vụ với câu trả lời trực tiếp về giá và thời gian ngay đầu bài.",
+        "Không dùng AI tạo hàng loạt trang theo quận huyện để tránh bị Google phạt lỗi spam trang cửa ngõ.",
+        "Khai báo website qua Bing Webmaster Tools và mở chặn bot OAI-SearchBot trong file robots.txt để ChatGPT quét dữ liệu."
+      ]
+    },
+    {
+      "heading": "Xử lý uy tín và so sánh",
+      "timestamp": "21:15",
+      "points": [
+        "Luật Quảng cáo phạt 80-120 triệu đồng nếu tự ý đăng trang so sánh dìm đối thủ mà thiếu căn cứ pháp lý.",
+        "Tìm đánh giá ngoài bằng cú pháp [tên công ty] đánh giá -site:tenmien.vn để rà soát và trả lời trực tiếp mọi lời chê.",
+        "Ghi đồng nhất tên đầy đủ, mã số thuế và địa chỉ mới trên mọi nền tảng để AI không nhận nhầm với đơn vị dính phốt."
+      ]
+    },
+    {
+      "heading": "Lộ trình thực hiện 4 tuần",
+      "timestamp": "26:49",
+      "points": [
+        "Tuần 1 lọc tin nhắn khách; tuần 2 sửa Maps; tuần 3 dựng trang dịch vụ và nộp Bing; tuần 4 viết bài giá thật."
+      ]
+    }
+  ],
+  "topics": [
+    "GEO",
+    "Tối ưu AI Search",
+    "Digital Marketing"
+  ],
+  "summarized_at": "2026-12-26T02:29:45.073181+00:00"
+}

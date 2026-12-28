@@ -1,0 +1,41 @@
+{
+  "video_id": "llhqS5H9LkI",
+  "title": "Claude Voice Mode (Mới) Đã Thay Đổi Cách Mình Làm Việc Với AI",
+  "channel": "Nhật Anh AI",
+  "channel_id": "UCA_COBb6hjOWBYGRUBHwy6g",
+  "published": "2026-12-27T13:00:30+00:00",
+  "url": "https://www.youtube.com/watch?v=llhqS5H9LkI",
+  "thumbnail": "https://i.ytimg.com/vi/llhqS5H9LkI/mqdefault.jpg",
+  "core": "Claude Voice Mode trên Desktop app cho phép nhập liệu và tương tác bằng giọng nói, giúp soạn thảo và tạo prompt nhanh gấp 2-3 lần so với gõ phím thông thường.",
+  "sections": [
+    {
+      "heading": "Quick Write (Dictate anywhere)",
+      "timestamp": "01:31",
+      "points": [
+        "Kích hoạt tại Cài đặt > Desktop app > bật Dictate anywhere.",
+        "Chuyển giọng nói thành văn bản trên mọi phần mềm máy tính, tự động ngắt câu và lọc từ thừa."
+      ]
+    },
+    {
+      "heading": "Write for me",
+      "timestamp": "03:36",
+      "points": [
+        "Chỉ cần nói ý chính, Claude sẽ tự soạn thành văn bản hoàn chỉnh dựa trên bối cảnh công việc đã hiểu."
+      ]
+    },
+    {
+      "heading": "Talk to Claude",
+      "timestamp": "06:18",
+      "points": [
+        "Đàm thoại hai chiều liên tục để trao đổi và cập nhật tiến độ trong khi AI đang chạy tác vụ.",
+        "Tính năng hiện chỉ hỗ trợ giao tiếp bằng tiếng Anh."
+      ]
+    }
+  ],
+  "topics": [
+    "Claude AI",
+    "Voice Mode",
+    "Năng suất làm việc"
+  ],
+  "summarized_at": "2026-12-28T02:16:22.669187+00:00"
+}

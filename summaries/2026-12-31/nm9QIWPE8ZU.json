@@ -1,0 +1,51 @@
+{
+  "video_id": "nm9QIWPE8ZU",
+  "title": "7 Dự Đoán Về AI Năm 2027 (Và Bạn Cần Làm Gì)",
+  "channel": "Nhật Anh AI",
+  "channel_id": "UCA_COBb6hjOWBYGRUBHwy6g",
+  "published": "2026-12-30T13:00:01+00:00",
+  "url": "https://www.youtube.com/watch?v=nm9QIWPE8ZU",
+  "thumbnail": "https://i.ytimg.com/vi/nm9QIWPE8ZU/mqdefault.jpg",
+  "core": "AI năm 2027 tăng trưởng theo cấp số nhân. Các công việc dài, phức tạp được AI độc lập thực hiện từ lên kế hoạch đến kiểm tra kết quả.",
+  "sections": [
+    {
+      "heading": "AI tiến hóa và tốc độ tăng trưởng",
+      "timestamp": "01:10",
+      "points": [
+        "Tốc độ năng lực AI tăng gấp đôi sau mỗi 3 tháng rưỡi; nửa cuối năm 2026, AI làm được việc kéo dài 1 tuần.",
+        "Mỗi bước sai giảm từ 1% xuống 0,1%, giúp AI hoàn thành trọn vẹn các dự án dài và phức tạp hơn."
+      ]
+    },
+    {
+      "heading": "Ba thay đổi lớn về cách dùng AI",
+      "timestamp": "03:10",
+      "points": [
+        "AI thông minh hơn qua từng phiên bản, biết tự lập kế hoạch và tự kiểm tra lỗi (tương tự vòng lặp recursive self-improvement).",
+        "Biết sử dụng AI không còn là lợi thế đặc biệt, kỹ năng cần thiết là chuyên môn sâu và thương hiệu cá nhân.",
+        "AI tiếp nhận việc bán hàng trực tuyến và dịch vụ khách hàng, yêu cầu doanh nghiệp tối ưu dữ liệu minh bạch."
+      ]
+    },
+    {
+      "heading": "Tác động đến lập trình và phần mềm",
+      "timestamp": "14:03",
+      "points": [
+        "Phần mềm được xây dựng bằng cách \"vibe code\" (mô tả bằng lời), giúp giảm mạnh chi phí và thời gian.",
+        "91% ứng dụng làm bằng AI có lỗ hổng bảo mật nghiêm trọng; vấn đề bảo mật và tấn công mạng tăng mạnh."
+      ]
+    },
+    {
+      "heading": "Chi phí và tương lai các công ty AI",
+      "timestamp": "23:17",
+      "points": [
+        "Giá gói AI phổ biến giữ ở mức 20 đô nhưng năng lực tính toán (compute) tăng; các hãng phải giảm lượng sử dụng hoặc giới hạn gói.",
+        "OpenAI và Anthropic tiến lên sàn chứng khoán, áp lực giảm chi phí và tối ưu nguồn lực tính toán ngày càng lớn."
+      ]
+    }
+  ],
+  "topics": [
+    "Trí tuệ nhân tạo",
+    "Dự đoán AI 2027",
+    "Tự động hóa workflow"
+  ],
+  "summarized_at": "2026-12-31T02:53:25.720941+00:00"
+}

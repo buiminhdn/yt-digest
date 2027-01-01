@@ -1,0 +1,61 @@
+{
+  "video_id": "FShSFyr585U",
+  "title": "AI năm 2027: 12 dự đoán, 7 chuyện nằm ngay trong công ty của bạn",
+  "channel": "Thanh Trần - 5 Phút AI",
+  "channel_id": "UCTumIe5W_2OoKUEDAq3xsKQ",
+  "published": "2026-12-31T12:23:19+00:00",
+  "url": "https://www.youtube.com/watch?v=FShSFyr585U",
+  "thumbnail": "https://i.ytimg.com/vi/FShSFyr585U/mqdefault.jpg",
+  "core": "Năm 2027, thước đo AI chuyển dịch từ việc ra mắt model mới sang khả năng giao trọn vẹn quy trình công việc cho AI Agent. Doanh nghiệp làm chủ dữ liệu nội bộ và thiết lập quy trình kiểm chứng tự động sẽ tạo ra lợi thế cạnh tranh thực sự.",
+  "sections": [
+    {
+      "heading": "Ứng dụng AI trong doanh nghiệp",
+      "timestamp": "01:11",
+      "points": [
+        "Báo cáo MIT chỉ ra 95% doanh nghiệp chi tiền cho AI sinh tạo chưa đo được lợi ích rõ ràng do chỉ ứng dụng ở mức cá nhân lẻ tẻ.",
+        "Thị trường phân hóa rõ giữa model cao cấp bán hợp đồng riêng và các model giá rẻ cạnh tranh bằng bộ khung Harness bao quanh.",
+        "Dữ liệu quy trình và chính sách lưu trong file nội bộ là yếu tố cốt lõi giữ chân doanh nghiệp chứ không phải bản thân model AI."
+      ]
+    },
+    {
+      "heading": "Xu hướng AI Agent và phần mềm",
+      "timestamp": "05:07",
+      "points": [
+        "Doanh nghiệp đầu tư mạnh khi AI Agent có khả năng chịu trách nhiệm trọn gói cả mảng việc mới thay vì chỉ hỗ trợ làm rẻ việc cũ.",
+        "Nhu cầu Kỹ sư triển khai trực tiếp (Forward Deployed Engineer) tăng từ 643 lên hơn 5.300 tin tuyển dụng chỉ trong một năm.",
+        "Doanh nghiệp dần tự dùng AI dựng công cụ nhỏ nội bộ, ngưng trả phí định kỳ cho các phần mềm SaaS tiện ích đơn giản."
+      ]
+    },
+    {
+      "heading": "Kiểm chứng tự động bằng AI",
+      "timestamp": "09:28",
+      "points": [
+        "Chi phí suy luận giảm mạnh khiến việc dùng AI tự đối soát hợp đồng, báo cáo tài chính trở thành tiêu chuẩn mặc định trước khi gửi.",
+        "Thói quen mở cửa sổ chat mới để AI đóng vai bên phản biện giúp phát hiện triệt để các sai sót ẩn trong bảng tính và văn bản."
+      ]
+    },
+    {
+      "heading": "Tác động việc làm và phần cứng",
+      "timestamp": "11:10",
+      "points": [
+        "Báo cáo Stanford 2026 cho thấy số lập trình viên 22-25 tuổi giảm gần 20% việc làm, thu hẹp đáng kể cơ hội của nhân sự mới.",
+        "Giá một bộ RAM DDR5 32GB tăng từ khoảng 100-200 USD lên hơn 430 USD do nhà máy dồn công suất làm bộ nhớ cho chip AI.",
+        "Các quy định cấp phép mới từ Mỹ làm chậm đà bám đuổi của Trung Quốc, đồng thời thúc đẩy các hãng Mỹ phát hành nhiều model mở."
+      ]
+    },
+    {
+      "heading": "Robot hình người và sinh học",
+      "timestamp": "14:05",
+      "points": [
+        "Trung Quốc chiếm hơn 97% sản lượng robot hình người nửa đầu năm 2026, nhưng đa phần vẫn đang dừng ở giai đoạn thử nghiệm.",
+        "AI bắt đầu mô phỏng thành công protein và tế bào trên máy tính, giúp rút ngắn thời gian tìm kiếm ứng viên thuốc điều trị ung thư."
+      ]
+    }
+  ],
+  "topics": [
+    "AI 2027",
+    "AI Agent",
+    "Xu hướng công nghệ"
+  ],
+  "summarized_at": "2027-01-01T02:59:35.410694+00:00"
+}

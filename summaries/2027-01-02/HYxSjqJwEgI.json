@@ -1,0 +1,60 @@
+{
+  "video_id": "HYxSjqJwEgI",
+  "title": "AI năm 2027: thôi sưu tầm câu lệnh, học 4 chặng giao việc",
+  "channel": "Thanh Trần - 5 Phút AI",
+  "channel_id": "UCTumIe5W_2OoKUEDAq3xsKQ",
+  "published": "2027-01-01T15:21:08+00:00",
+  "url": "https://www.youtube.com/watch?v=HYxSjqJwEgI",
+  "thumbnail": "https://i.ytimg.com/vi/HYxSjqJwEgI/mqdefault.jpg",
+  "core": "Kỹ năng dùng AI chuyển từ việc sưu tầm câu lệnh sang quy trình 4 chặng giao việc như quản lý nhân sự. Việc chuẩn hóa bối cảnh, quy tắc và bộ kiểm thử giúp tối ưu hiệu suất mà không phụ thuộc vào mô hình AI.",
+  "sections": [
+    {
+      "heading": "Chặng 1: Trước khi giao việc",
+      "timestamp": "03:03",
+      "points": [
+        "Giao việc theo khung SMART, đưa mẫu tốt/xấu và yêu cầu AI phỏng vấn ngược 5 câu cốt lõi.",
+        "Nêu trực tiếp vấn đề thay vì phỏng đoán sai khiến điểm benchmark AI giảm tới 46.7%.",
+        "Đưa tài liệu hình ảnh trực tiếp và đặt kỳ vọng đầu ra cao gấp 10 lần để kích hoạt AI."
+      ]
+    },
+    {
+      "heading": "Chặng 2: Lúc nhận bài",
+      "timestamp": "09:03",
+      "points": [
+        "Bắt AI tự đối chiếu từng số liệu giúp nâng chất lượng bài làm lên 2-3 lần.",
+        "Chấm điểm chéo bằng cửa sổ chat mới hoặc AI khác thay vì để AI tự kiểm tra bài mình.",
+        "Nói rõ đối tượng đọc và bối cảnh thông tin người đó vừa tiếp nhận."
+      ]
+    },
+    {
+      "heading": "Chặng 3: Sau khi sửa bài",
+      "timestamp": "12:05",
+      "points": [
+        "Đóng gói các lỗi lặp lại thành quy tắc cố định và định kỳ lọc bỏ quy tắc dư thừa.",
+        "Duy trì bộ ví dụ chuẩn có sẵn đáp án để kiểm thử hiệu quả mỗi khi đổi quy tắc hoặc model."
+      ]
+    },
+    {
+      "heading": "Chặng 4: Khi AI tự chạy",
+      "timestamp": "16:19",
+      "points": [
+        "Trả lời 5 câu hỏi chiến lược và tước bỏ quyền thực thi rủi ro như gửi thư hay thanh toán.",
+        "Phân tầng sử dụng model nhỏ, vừa và mạnh để quản trị chi phí token như quản lương."
+      ]
+    },
+    {
+      "heading": "Thói quen tối ưu với AI",
+      "timestamp": "20:34",
+      "points": [
+        "Luôn nghĩ tới AI trước tiên để cắt giảm tối thiểu 30% khối lượng công việc hàng ngày.",
+        "Ghi chép và công khai minh chứng thời gian hoàn thành công việc trước và sau khi dùng AI."
+      ]
+    }
+  ],
+  "topics": [
+    "Quy trình giao việc AI",
+    "Prompt Engineering 2027",
+    "Quản lý AI Agent"
+  ],
+  "summarized_at": "2027-01-02T02:48:16.414412+00:00"
+}
